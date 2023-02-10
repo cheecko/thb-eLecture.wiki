@@ -1,1 +1,1 @@
-ddd
+![](https://github.com/cheecko/thb-eLecture/blob/371fa90349f91cb2a055468469d6bbfb2b79f605/images/architektur.png)ddd
