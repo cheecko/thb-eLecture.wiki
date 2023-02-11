@@ -31,7 +31,7 @@ Als weitere Datenquelle wurde dafür allerdings die APIs der eLectures@THB Websi
 
 Damit stammen die Daten hauptsächlich aus **manueller Eingabe des Nutzers** sowie Daten der **eLectures@THB Website via API**.
 
-# 5. Definieren von SHACL-Formen
+# 5. Definieren von SHACL-Shapes
 
 Basierend auf der zur Verfügung stehenden TTL-Daten, die das gewünschte Endprodukt darstellten, wurden SHACL Shapes erstellt. Diese sind im Miroboard dokumentiert. 
 
