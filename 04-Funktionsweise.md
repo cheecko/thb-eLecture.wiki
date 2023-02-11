@@ -4,7 +4,10 @@ Fachbereich, Studiengang und Module werden über API der eLectures@THB abgefragt
 
 ![](https://github.com/cheecko/thb-eLecture/blob/371fa90349f91cb2a055468469d6bbfb2b79f605/images/ui.png)
 
-Der Nutzer kann hier alle relevanten Daten eingeben, die sich auf seine Vorlesung allgemein beziehen wie u.A. Name der eLecture, Sprache (Dropdown), Keywords (getrennt mit einem Komma), Beschreibung der eLecture. Die Lizenz ist vorausgefüllt und nicht änderbar, da diese zu diesem Zeitpunkt der Projektarbeit immer gleich ist. 
+Der Nutzer kann hier alle relevanten Daten eingeben, die sich auf seine Vorlesung allgemein beziehen wie u.A. Name der eLecture, Sprache (Dropdown), Keywords (getrennt mit einem Komma), Beschreibung der eLecture. Das Kürzel des Moduls (z.B. SVKE) muss eindeutig sein. Daher wird über die API der eLectures@THB die bestehenden Kürzel abgerufen, um Dopplungen zu vermeiden und eine Einmaligkeit zu gewährleisten. 
+
+Die Lizenz ist vorausgefüllt und nicht änderbar, da diese zu diesem Zeitpunkt der Projektarbeit immer gleich ist. 
+
 
 ***
 # Eingabe Videoclips
