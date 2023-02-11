@@ -36,9 +36,8 @@ Basierend auf der zur Verfügung stehenden TTL-Daten, die das gewünschte Endpro
 
 Beispielhaft wurde für die Anlage eines Videoobjektes definiert: Jedes Videoobjekt muss **genau einen Maintainer** mit **einer IRI** haben und muss **mind. 1 bzw. max. 2 additionalProperties** besitzen.
 
+![](https://github.com/cheecko/thb-eLecture/blob/83bd3b05b0813aa6eba7bc7954b3d4015cc400b6/images/auszug%20shacl%20shape.png)
 
-
-Das Team definierte die entsprechenden SHACL Shapes, um die in den Prototyp eingegebenen Daten zu validieren. Diese Shapes wurden verwendet, um zu bestätigen, dass die eingegebenen Daten mit den Constraints übereinstimmten.
 
 # 6. Feedbackschleifen
 
