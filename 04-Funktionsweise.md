@@ -19,6 +19,7 @@ Das Löschen von Videoclips ist nur möglich für das zuletzt angelegte Videoobj
 
 # Behandlung fehlerhafter Eingaben
 
+Sobald Eingaben nicht der definierten SHACL Shapes entsprechen, werden einerseits die betroffenen Felder rot markiert (z.B. sollten diese leer gelassen worden sein), andererseits gibt der Validation Report am unteren Ende der Seite Auskunft über die erwarteten Werte, die eingetragen werden sollen. 
 
 ![](https://github.com/cheecko/thb-eLecture/blob/371fa90349f91cb2a055468469d6bbfb2b79f605/images/error%20message.png)
 
@@ -27,5 +28,7 @@ Das Löschen von Videoclips ist nur möglich für das zuletzt angelegte Videoobj
 
 ***
 # Auszug einer erstellten TTL-Datei
+
+Stimmen alle eingegeben Daten mit den Shapes überein, wird eine finale TTL-Datei generiert und heruntergeladen. 
 
 ![](https://github.com/cheecko/thb-eLecture/blob/371fa90349f91cb2a055468469d6bbfb2b79f605/images/ttl.png)
