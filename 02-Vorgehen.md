@@ -46,11 +46,13 @@ Durch Konsultationen als auch interne Treffen wurden Funktionsweisen überprüft
 # 7. Erstellen eines ersten Mock-Ups
 Basierend auf dem ersten Konzept und Feedbacks wurde ein erstes Mock-up des Prototyps erstellt. Dieser diente als Grundlage für die weitere Entwicklung. 
 
-Hierbei wurde überlegt, wo welche Eingaben über den User erfolgen können sowie welche Felder Drohdown-Listen enthalten und welche Freitext ermöglichen. 
+Hierbei wurde überlegt, wo welche Eingaben über den User erfolgen können sowie welche Felder Drohdown-Listen enthalten und welche Freitext ermöglichen: 
 
+![](https://github.com/cheecko/thb-eLecture/blob/9ac943f956a5581f655f4c361d95290b8bb4752e/images/mockup.png)
 
+Hierbei wurde ebenfalls entschieden, die Erstellung der Videoobjekte in einer weiteren Eingabemaske zu ermöglichen.
 
 # 8. Gemeinsame Überprüfungen
 
-Anschließend wurden gemeinsame Tests des Prototyps durchgeführt, bei denen der SHACL Playground Zazukos Shapes Graph, Data Graph und Validation Report verwendet wurde. Diese Tests wurden durchgeführt, um sicherzustellen, dass der Prototyp die Kriterien erfüllte und die erstellten SHACL Shapes funktionierten.
+Anschließend wurden gemeinsame Tests des Prototyps durchgeführt, bei denen der SHACL Playground Zazukos Shapes Graph, Data Graph und Validation Report verwendet wurden. Diese Tests wurden durchgeführt, um sicherzustellen, dass der Prototyp die Kriterien erfüllte und die erstellten SHACL Shapes funktionierten.
 
