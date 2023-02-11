@@ -13,7 +13,7 @@ Im Anschluss können die einzelnen Videoclips angelegt werden per Klick auf den 
 
 Das Löschen von Videoclips ist nur möglich für das zuletzt angelegte Videoobjekt, aufgrund der automatischen Zählung der Clipnummer. 
 
-**Typ ergänzen!!**
+Das Dropdown-Feld Type erwartet einen Wert entweder Single oder Double. Der Nutzer wird darauf hingewiesen, was er eintragen muss.
 
 ***
 
