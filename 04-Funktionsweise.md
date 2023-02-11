@@ -24,4 +24,8 @@ Das Löschen von Videoclips ist nur möglich für das zuletzt angelegte Videoobj
 
 ![](https://github.com/cheecko/thb-eLecture/blob/371fa90349f91cb2a055468469d6bbfb2b79f605/images/validation%20report.png)
 
+
+***
+# Auszug einer erstellten TTL-Datei
+
 ![](https://github.com/cheecko/thb-eLecture/blob/371fa90349f91cb2a055468469d6bbfb2b79f605/images/ttl.png)
