@@ -7,6 +7,7 @@ Bei der Konzeption und Entwicklung des Prototypen wurde wie folgt vorgegangen:
 Die Entwicklung des Prototyps begann mit der Erfassung möglicher Use Cases. Dies geschah mithilfe von Miro, einer kollaborativen Internetanwendung. Das Team diskutierte und dokumentierte alle denkbaren Anwendungsfälle für den Prototyp, was bei der Festlegung des Projektumfangs hilfreich war.
 
 # 2. Überlegungen zur Struktur des Prototyps
+Auf Basis der potentiellen Use Cases wurden ersten Überlegung hinsichtlich des Aufbaus angestellt und welche technische Umsetzung möglich sei. 
 
 # 3. Materialbewertung
 
@@ -42,6 +43,7 @@ Beispielhaft wurde für die Anlage eines Videoobjektes definiert: Jedes Videoobj
 # 6. Feedbackschleifen
 
 Durch Konsultationen als auch interne Treffen wurden Funktionsweisen überprüft als auch aufkommende Fragen geklärt.
+Hierüber wurden u.A. die technische Umsetzung entschieden sowie der behandelte Use Case: Anlegen einer Videovorlesung.
 
 # 7. Erstellen eines ersten Mock-Ups
 Basierend auf dem ersten Konzept und Feedbacks wurde ein erstes Mock-up des Prototyps erstellt. Dieser diente als Grundlage für die weitere Entwicklung. 
