@@ -14,7 +14,6 @@ Das gleiche Problem besteht beim Abruf des Vortragenden über die API. Die IRI (
 
 ## Kürzel
 
-Das Kürzel des Moduls (z.B. SVKE) muss eindeutig sein. Daher wird über die API der eLectures@THB die bestehenden Kürzel abgerufen, um Dopplungen zu vermeiden und eine Einmaligkeit zu gewährleisten. 
 
 
 ***
