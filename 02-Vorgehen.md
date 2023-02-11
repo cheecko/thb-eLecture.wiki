@@ -32,6 +32,12 @@ Damit stammen die Daten hauptsächlich aus **manueller Eingabe des Nutzers** sow
 
 # 5. Definieren von SHACL-Formen
 
+Basierend auf der zur Verfügung stehenden TTL-Daten, die das gewünschte Endprodukt darstellten, wurden SHACL Shapes erstellt. Diese sind im Miroboard dokumentiert. 
+
+Beispielhaft wurde für die Anlage eines Videoobjektes definiert: Jedes Videoobjekt muss **genau einen Maintainer** mit **einer IRI** haben und muss **mind. 1 bzw. max. 2 additionalProperties** besitzen.
+
+
+
 Das Team definierte die entsprechenden SHACL Shapes, um die in den Prototyp eingegebenen Daten zu validieren. Diese Shapes wurden verwendet, um zu bestätigen, dass die eingegebenen Daten mit den Constraints übereinstimmten.
 
 # 6. Feedbackschleifen
