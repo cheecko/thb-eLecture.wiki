@@ -25,7 +25,10 @@ Diese Daten wurden verwendet, um das Design des Prototyps zu gestalten.
 
 # 4. Bestimmen der Datenquelle
 
-Anschließend legte das Team fest, woher die Daten für den Prototyp stammen sollten. Sie entschieden sich dafür, Benutzereingaben zuzulassen und, wenn möglich, Informationen aus Videos zu verwenden.
+Im Anschluss wurde festgelegt, woher die Daten für den Prototyp stammen sollten. Dabei wurde überlegt, ob es neben der manuellen Eingabe noch weitere Daten geben könnte wie z.B. die Meta-Daten der Videodatei. Da die Datei selbst nicht in diesem Prototypen hochgeladen wird, wurde diese Idee verworfen. 
+Als weitere Datenquelle wurde dafür allerdings die APIs der eLectures@THB Website identifiziert, über die bestehende Daten zu Fachbereichen, Studiengängen und Modulen abgerufen werden konnten.
+
+Damit stammen die Daten hauptsächlich aus **manueller Eingabe des Nutzers** sowie Daten der **eLectures@THB Website via API**.
 
 # 5. Definieren von SHACL-Formen
 
