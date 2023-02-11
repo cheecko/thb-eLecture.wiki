@@ -34,17 +34,21 @@ Damit stammen die Daten hauptsächlich aus **manueller Eingabe des Nutzers** sow
 
 Basierend auf der zur Verfügung stehenden TTL-Daten, die das gewünschte Endprodukt darstellten, wurden SHACL Shapes erstellt. Diese sind im Miroboard dokumentiert. 
 
-Beispielhaft wurde für die Anlage eines Videoobjektes definiert: Jedes Videoobjekt muss **genau einen Maintainer** mit **einer IRI** haben und muss **mind. 1 bzw. max. 2 additionalProperties** besitzen.
+Beispielhaft wurde für die Anlage eines Videoobjektes definiert: Jedes Videoobjekt muss **genau einen Maintainer** mit **einer IRI** haben und muss **mind. 1 bzw. max. 2 additionalProperties** besitzen:
 
 ![](https://github.com/cheecko/thb-eLecture/blob/83bd3b05b0813aa6eba7bc7954b3d4015cc400b6/images/auszug%20shacl%20shape.png)
 
 
 # 6. Feedbackschleifen
 
-Das Team nahm an internen Feedback-Schleifen teil und sprach mit den Beteiligten, um zu überprüfen, ob der Prototyp auf dem richtigen Weg war. Diese Feedback-Schleifen halfen dabei, eventuelle Fehler zu erkennen und sicherzustellen, dass der Prototyp die Kriterien erfüllte.
+Durch Konsultationen als auch interne Treffen wurden Funktionsweisen überprüft als auch aufkommende Fragen geklärt.
 
 # 7. Erstellen eines ersten Mock-Ups
-Das Team erstellte ein erstes Mock-up des Prototyps auf der Grundlage des Feedbacks und der in früheren Phasen getroffenen Entscheidungen. Dieses Mock-up dient als Grundlage für die weitere Entwicklung und Prüfung.
+Basierend auf dem ersten Konzept und Feedbacks wurde ein erstes Mock-up des Prototyps erstellt. Dieser diente als Grundlage für die weitere Entwicklung. 
+
+Hierbei wurde überlegt, wo welche Eingaben über den User erfolgen können sowie welche Felder Drohdown-Listen enthalten und welche Freitext ermöglichen. 
+
+
 
 # 8. Gemeinsame Überprüfungen
 
